@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.test.wordcount.service.WordServiceTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-02-28T15:26:28" hostname="ELIECER" time="0.031">
+  <properties/>
+  <testcase name="Caso LÃ­mite: PÃ¡rrafo vacÃ­o" classname="com.test.wordcount.service.WordServiceTest" time="0.024"/>
+  <testcase name="Caso del Examen: Contar palabras correctamente" classname="com.test.wordcount.service.WordServiceTest" time="0.004"/>
+  <testcase name="Flujo Alterno: Ignorar signos de puntuaciÃ³n" classname="com.test.wordcount.service.WordServiceTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
